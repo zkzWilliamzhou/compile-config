@@ -1,5 +1,7 @@
 # compile-config v2.0
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 **Compile-time configuration generator - YAML/JSON/TOML to type-safe C++ structs with zero runtime overhead**
 
 [![C++26](https://img.shields.io/badge/C%2B%2B26-active-green)](https://isocpp.org/std/status)
@@ -28,7 +30,7 @@
 
 ```bash
 # 安装
-pip install compile-config
+pip install "git+https://github.com/zkzWilliamzhou/compile-config.git"
 
 # 转换配置
 compile-config config.yaml --output config.hpp
